@@ -1,28 +1,22 @@
 import { z } from 'zod';
 
-export const bookingIdParamSchema = z.object({
+export const bookingIdParamSchema = {
   params: z.object({
     id: z.string().regex(/^\d+$/, 'Booking ID must be a positive integer'),
   }),
-});
+};
 
-export const createBookingSchema = z.object({
+export const createBookingSchema = {
   body: z.object({
     event_id: z
-      .number({
-        required_error: 'event_id is required',
-        invalid_type_error: 'event_id must be a number',
-      })
+      .number('event_id is required')
       .int('event_id must be an integer')
       .positive('event_id must be a positive integer'),
     tickets_booked: z
-      .number({
-        required_error: 'tickets_booked is required',
-        invalid_type_error: 'tickets_booked must be a number',
-      })
+      .number('tickets_booked is required')
       .int('tickets_booked must be an integer')
       .min(1, 'Must be at least 1'),
   }),
-});
+};
 
-export type CreateBookingInput = z.infer<typeof createBookingSchema>['body'];
+export type CreateBookingInput = z.infer<typeof createBookingSchema.body>;
