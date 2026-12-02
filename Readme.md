@@ -6,8 +6,8 @@ This repository contains the solutions of my **Next Level Software Development w
 
 ## Links
 
-* **Live Deployment URL:** `<>`
-* **Interview Video Link:** `<>`
+* **Live Deployment URL:** `https://eventhive-api-xi-eight.vercel.app/api/v1`
+* **Interview Video Link:** `https://drive.google.com/drive/folders/1T4-uSViFc_EHSoJKMpDPbKAi_3aQ1LbT?usp=sharing`
 
 ---
 
