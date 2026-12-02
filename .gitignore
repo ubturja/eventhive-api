@@ -19,3 +19,4 @@ npm-debug.log*
 *.log
 .DS_Store
 Thumbs.db
+pass.txt
